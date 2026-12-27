@@ -1,0 +1,8 @@
+asammdf~=8.4
+cantools~=40.2
+numpy~=2.2
+openpyxl~=3.1
+pandas~=2.2
+python-can~=4.5
+scipy~=1.15
+tkinterdnd2~=0.4.3
