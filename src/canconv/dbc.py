@@ -16,7 +16,7 @@ class DbcFile:
             raise ConversionError(
                 f"cantools を読み込めません ({type(e).__name__}: {e})。",
                 "別のパッケージ can が python-can を壊している可能性があります。"
-                "README の「起動できないとき」を参照してください。") from e
+                "README の「起動や変換ができないとき」を参照してください。") from e
         self.path, self.name = path, os.path.basename(path)
         self.warnings = []
         if not os.path.isfile(path):
