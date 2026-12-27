@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.canconv_*/
+
+# 車両のログと DBC は公開しない
+*.asc
+*.blf
+*.mf4
+*.dbc
